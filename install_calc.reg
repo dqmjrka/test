@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\notepadapp]
+@="URL:notepadapp Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\notepadapp\shell\open\command]
+@="\"C:\\Windows\\System32\\cmd.exe\" /c start notepad"
